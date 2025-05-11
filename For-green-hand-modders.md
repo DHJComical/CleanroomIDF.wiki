@@ -26,5 +26,10 @@
 ## Run Minecraft Client
 1. Click on the Gradle tab and select the runClient task
 2. Wait for the game to start
+![屏幕截图 2025-05-11 121548](https://github.com/user-attachments/assets/115b1ed9-f2a0-4295-ab4f-ffb0d0fd9fed)
+
 3. The Minecraft running!!!
-4. You can see the mod in the mods page
+![屏幕截图 2025-05-11 121625](https://github.com/user-attachments/assets/ac18d0fa-dc8b-4bc9-b32e-1f52790cc325)
+
+4. You can see the IDF mod in the mods page
+![屏幕截图 2025-05-11 121706](https://github.com/user-attachments/assets/d1c4f071-63de-4faa-9fcf-9b8c94236227)
