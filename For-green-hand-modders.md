@@ -22,3 +22,8 @@
 
 5. Wait for the decompilation to finish(this may take a while)
 ![屏幕截图 2025-05-11 120034](https://github.com/user-attachments/assets/c4ce8134-3fa3-4210-852a-b51cc97194e7)
+
+## Run Minecraft Client
+1. Click on the Gradle tab and select the runClient task
+2. Wait for the game to start
+3. The Minecraft running!!!
