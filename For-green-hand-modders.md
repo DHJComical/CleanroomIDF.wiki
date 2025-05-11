@@ -38,11 +38,20 @@
 # Set mod information
 (In IDEA, `/` is equivalent to `.`)
 1. Close the file browser settings on the left: `Appearance > Software packages in compressed space`
+![屏幕截图 2025-05-11 155645](https://github.com/user-attachments/assets/1c33a3a8-2fef-4824-89be-af6297166bfa)
+
 2. Select the package `somebody` under `src.main.java.com` and right-click to rename it.(Also rename `idlframework`) <br> `somebody`:  your name <br>`idlframework`: your mod id
+![屏幕截图 2025-05-11 163928](https://github.com/user-attachments/assets/7ebc9e7b-a8b9-467e-9e87-b4b1982ed7bb)
+
 3. Open the Reference.java `src.main.java.com.yourname.yourmodid.util.Reference.java`
 4. If you didn't take the first step.You will probably see the following code:<br>`public static final String CLIENT_PROXY_CLASS = "proxy.com.yourname.yourmodid.ClientProxy";`<br>`public static final String SERVER_PROXY_CLASS = "proxy.com.yourmane.yourmodid.ServerProxy";`<br>but they are wrong.(This is a IDEA rename bug)You have to modify them to<br>`public static final String CLIENT_PROXY_CLASS = "com.yourname.yourmodid.proxy.ClientProxy";`<br>`public static final String SERVER_PROXY_CLASS = "com.youname.yourmodid.proxy.ServerProxy";`
+![屏幕截图 2025-05-11 164136](https://github.com/user-attachments/assets/7405f4b1-b9b7-425e-aa3e-84d9e6fec224)
+
 5. Run `runClient` task, make sure it works(exit it finally).
+
 6. Rename `idlframework` under `src.main.resources.assets`to `yourmodid`
+![屏幕截图 2025-05-11 164252](https://github.com/user-attachments/assets/6fb2f114-4b61-4af3-bbb0-0341206bea0f)
+
 7. Fix <br>`mod_version = 0.1.101`<br>
    `root_package = com.somebody`<br>
    `mod_id = idlframework`<br>
@@ -51,9 +60,13 @@
    `mod_url = https://www.mcmod.cn/class/2421.html`<br>
    `mod_authors = Taoism DeepLake`<br>
    `mod_credits = Idealland - they provided this framework.`<br>in `gradle.properties`
-8. Fix `MODID`, `NAME`, `VERSION` in `src.main.java.com.yourname.yourmodid.Main.java`
-9. Run `runClient` task, you can see the fixed mod in the mods page
+![屏幕截图 2025-05-11 164350](https://github.com/user-attachments/assets/b55dfa14-3448-4b83-8f48-e3d678130831)
 
+8. Fix `MODID = yourmodid`, `NAME = yourmodname`, `VERSION = yourmodversion` in `src.main.java.com.yourname.yourmodid.Main.java`
+![屏幕截图 2025-05-11 164447](https://github.com/user-attachments/assets/afb9af7a-3468-4cea-9064-04a4a1e02bf6)
+
+9. Run `runClient` task, you can see the fixed mod in the mods page
+![image](https://github.com/user-attachments/assets/719d4a0c-ec70-4a34-ba4e-46fc5359d6e8)
 
 # Add a new item
 
