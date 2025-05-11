@@ -17,7 +17,7 @@
 3. Wait for the project to load
 ![屏幕截图 2025-05-11 115831](https://github.com/user-attachments/assets/960a490a-a61b-4663-8136-667987327643)
 
-4. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompSpacework task)
+4. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompWorkspace task)
 ![屏幕截图 2025-05-11 115511](https://github.com/user-attachments/assets/c4a222b2-0767-473b-a224-6d51cd8586a2)
 
 5. Wait for the decompilation to finish(this may take a while)
