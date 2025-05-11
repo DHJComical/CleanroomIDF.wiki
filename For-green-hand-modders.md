@@ -14,6 +14,8 @@
 2. Open the project root directory in your IDE
 ![image](https://github.com/user-attachments/assets/7c473ec4-3394-419a-932e-a802bd0f71ca)
 
-3. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompSpacework task)
+3. Wait for the project to load
 
-4. Wait for the decompilation to finish(this may take a while)
+4. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompSpacework task)
+
+5. Wait for the decompilation to finish(this may take a while)
