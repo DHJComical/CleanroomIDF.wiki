@@ -52,7 +52,7 @@
 6. Rename `idlframework` under `src.main.resources.assets`to `yourmodid`
 ![屏幕截图 2025-05-11 164252](https://github.com/user-attachments/assets/6fb2f114-4b61-4af3-bbb0-0341206bea0f)
 
-7. Fix <br>`mod_version = 0.1.101`<br>
+7. Revise <br>`mod_version = 0.1.101`<br>
    `root_package = com.somebody`<br>
    `mod_id = idlframework`<br>
    `mod_name = Idealland Framework`<br>
@@ -65,7 +65,7 @@
 8. Fix `MODID = yourmodid`, `NAME = yourmodname`, `VERSION = yourmodversion` in `src.main.java.com.yourname.yourmodid.Main.java`
 ![屏幕截图 2025-05-11 164447](https://github.com/user-attachments/assets/afb9af7a-3468-4cea-9064-04a4a1e02bf6)
 
-9. Run `runClient` task, you can see the fixed mod in the mods page
+9. Run `runClient` task, you can see the revised mod in the mods page
 ![image](https://github.com/user-attachments/assets/719d4a0c-ec70-4a34-ba4e-46fc5359d6e8)
 
 # Add a new item
