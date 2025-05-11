@@ -9,6 +9,11 @@
 ## Open the IDF project
 
 1. Download the IDF project from [GitHub](https://github.com/DHJComical/CleanroomIDF) or fork it
+![image](https://github.com/user-attachments/assets/e04505ed-e93e-4e5c-a0bf-71bb45fa1cbc)
+
 2. Open the project root directory in your IDE
+![image](https://github.com/user-attachments/assets/7c473ec4-3394-419a-932e-a802bd0f71ca)
+
 3. Run ./gradlew setupDecompSpacework in the terminal(or click on the Gradle tab and select the setupDecompSpacework task)
+
 4. Wait for the decompilation to finish(this may take a while)
