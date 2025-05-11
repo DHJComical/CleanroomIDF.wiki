@@ -17,14 +17,14 @@
 3. Wait for the project to load
 ![屏幕截图 2025-05-11 115831](https://github.com/user-attachments/assets/960a490a-a61b-4663-8136-667987327643)
 
-4. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompWorkspace task)
+4. Run `./gradlew setupDecompWorkspace` in the terminal(or click on the Gradle tab and select the setupDecompWorkspace task)
 ![屏幕截图 2025-05-11 115511](https://github.com/user-attachments/assets/c4a222b2-0767-473b-a224-6d51cd8586a2)
 
 5. Wait for the decompilation to finish(this may take a while)
 ![屏幕截图 2025-05-11 120034](https://github.com/user-attachments/assets/c4ce8134-3fa3-4210-852a-b51cc97194e7)
 
 ## Run Minecraft Client
-1. Click on the Gradle tab and select the runClient task
+1. Click on the Gradle tab and select the `runClient` task
 2. Wait for the game to start
 ![屏幕截图 2025-05-11 121548](https://github.com/user-attachments/assets/115b1ed9-f2a0-4295-ab4f-ffb0d0fd9fed)
 
@@ -33,3 +33,29 @@
 
 4. You can see the IDF mod in the mods page
 ![屏幕截图 2025-05-11 121706](https://github.com/user-attachments/assets/d1c4f071-63de-4faa-9fcf-9b8c94236227)
+
+
+# Set mod information
+(In IDEA, `/` is equivalent to `.`)
+1. Close the file browser settings on the left: `Appearance > Software packages in compressed space`
+2. Select the package `somebody` under `src.main.java.com` and right-click to rename it.(Also rename `idlframework`) <br> `somebody`:  your name <br>`idlframework`: your mod id
+3. Open the Reference.java `src.main.java.com.yourname.yourmodid.util.Reference.java`
+4. If you didn't take the first step.You will probably see the following code:<br>`public static final String CLIENT_PROXY_CLASS = "proxy.com.yourname.yourmodid.ClientProxy";`<br>`public static final String SERVER_PROXY_CLASS = "proxy.com.yourmane.yourmodid.ServerProxy";`<br>but they are wrong.(This is a IDEA rename bug)You have to modify them to<br>`public static final String CLIENT_PROXY_CLASS = "com.yourname.yourmodid.proxy.ClientProxy";`<br>`public static final String SERVER_PROXY_CLASS = "com.youname.yourmodid.proxy.ServerProxy";`
+5. Run `runClient` task, make sure it works(exit it finally).
+6. Rename `idlframework` under `src.main.resources.assets`to `yourmodid`
+7. Fix <br>`mod_version = 0.1.101`<br>
+   `root_package = com.somebody`<br>
+   `mod_id = idlframework`<br>
+   `mod_name = Idealland Framework`<br>
+   `mod_description = A modding framework presented by Idealland.`<br>
+   `mod_url = https://www.mcmod.cn/class/2421.html`<br>
+   `mod_authors = Taoism DeepLake`<br>
+   `mod_credits = Idealland - they provided this framework.`<br>in `gradle.properties`
+8. Fix `MODID`, `NAME`, `VERSION` in `src.main.java.com.yourname.yourmodid.Main.java`
+9. Run `runClient` task, you can see the fixed mod in the mods page
+
+
+# Add a new item
+
+## Code
+1. Add a new line of code in ModItem(src/main/java/com/somebody/idlframework/item/ModItem.java)
