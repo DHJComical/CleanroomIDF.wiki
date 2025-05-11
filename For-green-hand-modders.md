@@ -27,3 +27,4 @@
 1. Click on the Gradle tab and select the runClient task
 2. Wait for the game to start
 3. The Minecraft running!!!
+4. You can see the mod in the mods page
