@@ -9,13 +9,16 @@
 ## Open the IDF project
 
 1. Download the IDF project from [GitHub](https://github.com/DHJComical/CleanroomIDF) or fork it
-![image](https://github.com/user-attachments/assets/e04505ed-e93e-4e5c-a0bf-71bb45fa1cbc)
+![屏幕截图 2025-05-11 114916](https://github.com/user-attachments/assets/e443bea6-3843-4dbd-a9e1-2441ad1df019)
 
 2. Open the project root directory in your IDE
-![image](https://github.com/user-attachments/assets/7c473ec4-3394-419a-932e-a802bd0f71ca)
+![屏幕截图 2025-05-11 115056](https://github.com/user-attachments/assets/bae4319b-3bf4-4bfc-8442-88130f07e8c4)
 
 3. Wait for the project to load
+![屏幕截图 2025-05-11 115831](https://github.com/user-attachments/assets/960a490a-a61b-4663-8136-667987327643)
 
 4. Run ./gradlew setupDecompWorkspace in the terminal(or click on the Gradle tab and select the setupDecompSpacework task)
+![屏幕截图 2025-05-11 115511](https://github.com/user-attachments/assets/c4a222b2-0767-473b-a224-6d51cd8586a2)
 
 5. Wait for the decompilation to finish(this may take a while)
+![屏幕截图 2025-05-11 120034](https://github.com/user-attachments/assets/c4ce8134-3fa3-4210-852a-b51cc97194e7)
