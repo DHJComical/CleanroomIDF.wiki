@@ -76,3 +76,6 @@
 
 ## Code
 1. Add a new line of code in ModItem(src/main/java/com/somebody/idlframework/item/ModItem.java)
+   - `public static final Item ITEM_NAME  = new ItemBase("item_name");`
+   - `ITEM_NAME` should be in all caps
+   - `item name` should be in all lowercase,it is the Translation Key with your item (it was called `Unlocalized Name` before)
